@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Science des Données</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">CM.Portfolio</a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+      aria-controls="navMenu" aria-expanded="false">
+      <i class="bi bi-list fs-4" style="color:var(--text)"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="#about">À Propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#parcours">Parcours</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experiences">Expériences</a></li>
+        <li class="nav-item"><a class="nav-link" href="#personnelle">Passions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+        <button class="btn-theme" id="theme-toggle" title="Changer le thème">
+          <i class="bi bi-moon-fill" id="theme-icon"></i>
+        </button>
+        <a href="#contact" class="btn-primary-custom d-none d-lg-inline-flex align-items-center gap-2 py-2 px-4">
+          <i class="bi bi-send"></i> Me contacter
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Actuellement Alternante en tant que Data Analyst à l'URSSAF Caisse Nationale
+        </div>
+
+        <h1 class="hero-title">
+          Je transforme<br>
+          les <span class="highlight">données</span><br>
+          en décisions
+        </h1>
+
+        <p class="hero-desc">
+          Je suis Clara MOUASSAMI, étudiante en BUT Science des Données. J'aime l'analyse des données, la visualisation et l'informatique décisionnelle. Mon but ? Donner du sens aux données pour éclairer les stratégies.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projets" class="btn-primary-custom d-inline-flex align-items-center gap-2">
+            <i class="bi bi-grid-1x2"></i> Voir mes projets
+          </a>
+          <a href="CV/CV_Clara_MOUASSAMI.pdf" class="btn-outline-custom d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-download"></i> Télécharger CV
+         </a>
+        </div>
+
+        <div class="skill-chips">
+          <span class="skill-chip">🐍 Python</span>
+          <span class="skill-chip">🗄️ SQL</span>
+          <span class="skill-chip">📊 Power BI</span>
+          <span class="skill-chip">📈 Excel</span>
+          <span class="skill-chip">📉 Data Viz</span>
+          <span class="skill-chip">🤖 Machine Learning</span>
+ 	  <span class="skill-chip">R</span>
+	  <span class="skill-chip">SAS</span>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-num">6+</div>
+            <div class="stat-label">Projets réalisés</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">BUT2</div>
+            <div class="stat-label">Niveau d'études</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-photo-wrapper">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo">
+            <img src="img/ma-photo.jpg" alt="Clara Mouassami" class="img-fluid">
+          </div>
+
+          <div class="hero-stat-card s1">
+            <div class="num">Modèles</div>
+            <div>Statistiques & Prédictions</div>
+          </div>
+          <div class="hero-stat-card s2">
+            <div class="num">Dashboards</div>
+            <div>Décisionnels Interactifs</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">À propos</p>
+      <h2 class="section-title">Qui suis-je ?</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="row g-4 mt-2">
+
+      <div class="col-lg-7 reveal reveal-delay-1">
+        <div class="about-card">
+          <h4 style="font-family:var(--font-display);font-weight:700;margin-bottom:1rem">A propos de moi</h4>
+          <p style="color:var(--text-muted);line-height:1.8;font-size:.95rem">
+            J'aime beaucoup les chiffres et leur capacité à révéler ce qui est invisible à l'œil nu, donner du sens. J'ai choisi le BUT Science des Données pour allier rigueur analytique et créativité.
+          </p>
+          <div class="about-quote">
+
+            "Le but est de transformer les données en informations, et les informations en idées. — Carleton Fiorina (Ancienne PDG de Hewlett-Packard)"
+
+          </div>
+
+          <p style="color:var(--text-muted);line-height:1.8;font-size:.95rem">
+            Ma formation et mes différentes experiences m'ont permises d'acquérir un bagage pluridisciplinaire. Entre la maîtrise les outils techniques (Python, SQL, Power BI) tout en cultivant la capacité à communiquer les résultats de manière claire et percutante ; le fameux <strong>data storytelling</strong>. Mon objectif : évoluer vers des postes à la croisée de la data et de la stratégie d'entreprise.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-5 reveal reveal-delay-2">
+        <div class="about-card">
+          <h4 style="font-family:var(--font-display);font-weight:700;margin-bottom:1.5rem">Ce qui me définit</h4>
+
+          <div class="value-item">
+            <div class="value-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <div>
+              <div style="font-weight:600;margin-bottom:3px">Analytique & rigoureuse</div>
+              <div style="color:var(--text-muted);font-size:.88rem">J'aborde chaque problem avec méthode et précision, en explorant les données sous tous les angles.</div>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon"><i class="bi bi-chat-quote"></i></div>
+            <div>
+              <div style="font-weight:600;margin-bottom:3px">Data Storytelling</div>
+              <div style="color:var(--text-muted);font-size:.88rem">Je traduis les résultats complexes en messages clairs et actionnables pour tout type d'audience.</div>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon"><i class="bi bi-bullseye"></i></div>
+            <div>
+              <div style="font-weight:600;margin-bottom:3px">Orientée impact</div>
+              <div style="color:var(--text-muted);font-size:.88rem">Mon ambition est d'utiliser la data pour prendre de meilleures décisions et créer de la valeur concrète.</div>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon"><i class="bi bi-heart-pulse"></i></div>
+            <div>
+              <div style="font-weight:600;margin-bottom:3px">Engagée & humaine</div>
+              <div style="color:var(--text-muted);font-size:.88rem">La technologie au service des personnes : un fil conducteur dans mes projets et engagements.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">Parcours</p>
+      <h2 class="section-title">Mon <span>chemin</span></h2>
+    <div class="row">
+      <div class="col-lg-8 offset-lg-2">
+        <div class="timeline reveal reveal-delay-1">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2024 — Présent</span>
+              <div class="timeline-title">BUT Science des Données (SD)</div>
+              <div class="timeline-sub"><i class="bi bi-building me-1"></i> IUT Paris Rives de Seine</div>
+              <div class="timeline-desc">
+                Formation pluridisciplinaire couvrant statistiques avancées, machine learning, bases de données SQL/NoSQL, visualisation (Power BI, RShiny), et gestion de projets data. Mathématiques appliquées, probabilités et statistiques descriptives. Nombreux projets appliqués sur données réelles.
+                <div class="mt-3 d-flex flex-wrap gap-2">
+                  <span class="tool-badge">Python</span><span class="tool-badge">SQL</span>
+                  <span class="tool-badge">R</span><span class="tool-badge">Power BI</span>
+                  <span class="tool-badge">Statistiques</span><span class="tool-badge">Machine Learning</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2021 — 2024</span>
+              <div class="timeline-title">Baccalauréat Général Section européenne Anglaise</div>
+              <div class="timeline-sub"><i class="bi bi-mortarboard me-1"></i> Spécialités : Mathématiques · Physique-Chimie</div>
+<div class="timeline-sub"><i class="bi bi-mortarboard me-1"></i> Option : Maths expertes</div>
+              <div class="timeline-desc">
+                Obtention du baccalauréat avec mention très bien. Spécialités Mathématiques et Physique-Chimie, qui ont renforcé mes bases analytiques et mon goût pour la résolution de problèmes complexes.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="projets">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">Projets</p>
+      <h2 class="section-title">Mes <span>réalisations</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Des projets concrets, des données réelles, des insights actionnables</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-1">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalCarburant" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-cyan"><i class="bi bi-speedometer2"></i></div>
+            <span class="project-domain tag-cyan">BUT 2</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Analyse des disparités du marché des carburants en France </div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>Intégration et visualisation des données open-data des prix des carburants en France</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>Dashboard interactif pour analyser les tendances régionales et temporelles</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Dashboard avec des visuels interactifs. Soutenance orale.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">Power BI</span>
+              <span class="tool-badge">DAX</span>
+              <span class="tool-badge">Power Query</span>
+              <span class="tool-badge">Ministère de l'économie, des Finances et de la Souveraineté industrielle, énergétique et numérique</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-2">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalSerieTemp" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-purple"><i class="bi bi-activity"></i></div>
+            <span class="project-domain tag-purple">BUT2</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Analyse de séries temporelles de la production solaire américaine</div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>Analyse et modélisation de l’évolution de la production d’électricité solaire aux États-Unis à partir des données de l’U.S. Energy Information Administration entre 2001 et 2024.</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>Étudier les tendances de la production solaire et construire un modèle de prévision pour l’année 2025.</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Rapport écrit complet (Word). Modélisation ARIMA, décomposition tendance/saisonnalité, prévisions documentées.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">R / RStudio</span>
+              <span class="tool-badge">ARIMA</span>
+              <span class="tool-badge">Séries temporelles</span>
+              <span class="tool-badge">Rapport écrit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-3">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalRGPD" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-amber"><i class="bi bi-shield-lock"></i></div>
+            <span class="project-domain tag-amber">BUT2</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Conformité réglementaire pour analyser des données</div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>Analyse d’un projet RH fictif exploitant les données des salariés issues d'applications internes.</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>L’objectif de ce projet était d’évaluer la conformité juridique et éthique du dispositif au regard du RGPD et des libertés fondamentales des collaborateurs.</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Tableau  structuré recensant chaque problème identifié, sa criticité et les recommandations associées au contexte instauré.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">RGPD</span>
+              <span class="tool-badge">Sécurité</span>
+              <span class="tool-badge">Gouvernance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-1">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalFacto" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-green"><i class="bi bi-diagram-3"></i></div>
+            <span class="project-domain tag-green">BUT 2</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Analyse statistique de la taille du cerveau des chauves-souris selon leur régime alimentaire</div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>Cette étude analyse les caractéristiques cérébrales de 63 espèces de chauves-souris afin de comprendre les liens entre morphologie, alimentation et phylogénie.</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>Explorer les relations entre la masse du cerveau, les régions cérébrales et le régime alimentaire grâce à des méthodes statistiques multidimensionnelles.</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Rapport de 15–20 pages. Réduction dimensionnelle, interprétation des axes factoriels, visualisation des individus et variables.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">R / RStudio</span>
+              <span class="tool-badge">ACP</span>
+              <span class="tool-badge">AFC</span>
+              <span class="tool-badge">Méthodes factorielles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-2">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalSwanGanz" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-rose"><i class="bi bi-heart-pulse"></i></div>
+            <span class="project-domain tag-rose">BUT1</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Épidémiologie Clinique : Analyse épidémiologique de l’impact de la sonde de Swan-Ganz en réanimation</div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>Cette étude porte sur des patients admis en soins intensifs afin d’évaluer l’utilisation de la sonde de Swan-Ganz dans un contexte clinique réel.</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>Analyser l’influence de la sonde de Swan-Ganz sur différents profils de patients à l’aide d’analyses statistiques et d’un nettoyage de données médicales.</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Analyse descriptive complète, nettoyage avancé (valeurs aberrantes, manquantes), analyse uni/bivariée, début d'analyse de sous-groupes.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">R</span>
+              <span class="tool-badge">Data Cleaning</span>
+              <span class="tool-badge">Stat. desc.</span>
+              <span class="tool-badge">Analyse bivariée</span>
+              <span class="tool-badge">Santé</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-xl-4 reveal reveal-delay-3">
+        <div class="project-card" role="button" data-bs-toggle="modal" data-bs-target="#modalURSSAF" style="cursor:pointer">
+          <div class="project-header">
+            <div class="project-icon pi-indigo"><i class="bi bi-file-earmark-bar-graph"></i></div>
+            <span class="project-domain tag-indigo">Alternance</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Reporting Mensuel — Suivi des Stocks & Fraudes</div>
+            <div class="project-meta">
+              <div class="project-meta-item"><strong>Contexte</strong><span>URSSAF Caisse Nationale — mission en alternance Data Analyst</span></div>
+              <div class="project-meta-item"><strong>Objectif</strong><span>Automatiser le suivi mensuel des dossiers entrants et analyser les tendances par type de fraude</span></div>
+            </div>
+            <div class="project-result">
+              <strong>Résultats</strong>
+              Tableau de bord Excel automatisé (fonctions avancées), extraction et requêtage des données de stocks, analyse des fraudes par catégorie, livraison mensuelle aux équipes métier.
+            </div>
+            <div class="project-tools">
+              <span class="tool-badge">Excel avancé</span>
+              <span class="tool-badge">Requêtage</span>
+              <span class="tool-badge">Extraction</span>
+              <span class="tool-badge">Reporting automatisé</span>
+              <span class="tool-badge">Analyse fraude</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div></div>
+</section>
+
+
+<div class="modal fade" id="modalCarburant" tabindex="-1" aria-labelledby="modalCarburantLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-cyan" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">BUT2</span>
+          <h5 class="modal-title mt-2" id="modalCarburantLabel" style="font-family:var(--font-display);font-weight:700">Analyse des disparités du marché des carburants en France (Power BI)</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" style="filter:var(--bs-btn-close-white-filter, none)"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; margin-top:16px">
+              <img src="captures/carburant_dashboard.jpeg" style="width:100%; display:block; object-fit:cover;">
+            </div>
+            <div style="background:var(--surface2); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; margin-top:16px">
+    <img src="captures/Capture_SAE_INTEGRATION_2.png" style="width:100%; display:block; object-fit:cover;">
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Objectif</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+              Intégration et visualisation des données open-data des prix des carburants en France. L'objectif était de construire un dashboard interactif permettant d'analyser les tendances régionales et temporelles à destination d'un public non-technique.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Ce que j'ai fait</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>data.economie.gouv.fr</li>
+              <li>Nettoyage et transformation des données avec Power Query</li>
+              <li>Création de visuels interactifs (cartes, courbes, slicers...)</li>
+              <li>Soutenance orale devant jury</li>
+            </ul>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Résultats clés</h6>
+            <div class="project-result" style="background:var(--surface2);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:10px 14px;font-size:.85rem;color:var(--text-muted)">
+              Prix moyen (au 14/01/2026)<strong>1,57€/L</strong> Dashboard multi-pages livré
+            </div>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">Power BI</span>
+              <span class="tool-badge">DAX</span>
+              <span class="tool-badge">Power Query</span>
+            </div>
+
+            <a href="rapports/SAE_INTEGRATION.pdf" target="_blank" class="btn-outline-custom d-inline-flex align-items-center gap-2 mt-4" style="padding:10px 20px;font-size:.85rem">
+              <i class="bi bi-file-earmark-pdf"></i> Voir le rapport PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalSerieTemp" tabindex="-1" aria-labelledby="modalSerieTempLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-purple" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">Statistiques · BUT2</span>
+          <h5 class="modal-title mt-2" id="modalSerieTempLabel" style="font-family:var(--font-display);font-weight:700">Analyse de séries temporelles de la production solaire américaine</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font-size:.9rem">
+              <img src="captures/capture_SAE_Donnees_Temporelles.png" style="width:100%; display:block; object-fit:cover;">
+
+            </div>
+                      </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Objectif</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+              Analyse et modélisation d'une série temporelle sur RStudio. L'objectif était de maîtriser les étapes clés : stationnarisation, identification du modèle, estimation et prévision.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Ce que j'ai fait</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Exploration et visualisation de la série brute</li>
+              <li>Décomposition tendance / saisonnalité / résidus</li>
+              <li>Tests de stationnarité</li>
+              <li>Modélisation ARIMA et sélection par AIC/BIC</li>
+              <li>Prévisions et intervalles de confiance</li>
+              <li>Rédaction d'un rapport complet (Word)</li>
+            </ul>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">R / RStudio</span>
+              <span class="tool-badge">ARIMA</span>
+              <span class="tool-badge">Séries temp.</span>
+              <span class="tool-badge">Rapport écrit</span>
+            </div>
+
+            <a href="rapports/serie_temporelle_rapport.pdf" target="_blank" class="btn-outline-custom d-inline-flex align-items-center gap-2 mt-4" style="padding:10px 20px;font-size:.85rem">
+              <i class="bi bi-file-earmark-pdf"></i> Voir le rapport PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalRGPD" tabindex="-1" aria-labelledby="modalRGPDLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-amber" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">Gouvernance · BUT2</span>
+          <h5 class="modal-title mt-2" id="modalRGPDLabel" style="font-family:var(--font-display);font-weight:700">SAE — Conformité RGPD</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font-size:.9rem">
+                <img src="captures/capture_sae_conformite.png" style="width:100%; display:block; object-fit:cover;">
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Objectif</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+              Mise en contexte d'un cas d'analyse de conformité d'une base de données. À partir d'un contexte métier instauré, il s'agissait d'identifier les données ou traitements ne respectant pas le RGPD et de proposer des recommandations.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Ce que j'ai fait</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Analyse du contexte métier et de la base de données fournie</li>
+              <li>Identification des non-conformités RGPD (finalité, minimisation, durée de conservation...)</li>
+              <li>Évaluation de la criticité de chaque problème</li>
+              <li>Structuration des résultats dans un tableau documenté</li>
+              <li>Proposition d'actions correctives argumentées</li>
+            </ul>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">Excel</span>
+              <span class="tool-badge">RGPD</span>
+              <span class="tool-badge">Data Quality</span>
+              <span class="tool-badge">Gouvernance</span>
+            </div>
+             <a href="rapports/SAE_CONFORMITE.pdf" target="_blank" class="btn-outline-custom d-inline-flex align-items-center gap-2 mt-4" style="padding:10px 20px;font-size:.85rem">
+              <i class="bi bi-file-earmark-pdf"></i> Voir le rapport PDF
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalFacto" tabindex="-1" aria-labelledby="modalFactoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-green" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">Analyse multivariée · BUT2</span>
+          <h5 class="modal-title mt-2" id="modalFactoLabel" style="font-family:var(--font-display);font-weight:700">SAE — Méthodes Factorielles · Chauves-souris</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font-size:.9rem">
+              <img src="captures/cercle_de_correlation_methodes_factorielles.png" style="width:100%; display:block; object-fit:cover;">
+              
+            </div>
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);padding:20px;margin-top:16px;color:var(--text-muted);font-size:.85rem">
+              <i class="bi bi-code-slash me-2"></i>
+              <strong>Extrait de code R</strong>
+              <pre style="margin-top:10px;font-size:.78rem;opacity:.7">fviz_pca_ind(res_pca,
+             axes = c(1, 2),
+             col.ind = clust,
+             palette = c("#E41A1C", "#377EB8", "#4DAF4A", "#984EA3"),
+             addEllipses = TRUE,
+             ellipse.type = "confidence",
+             repel = FALSE,
+             legend.title = "Classe",
+             title = "Plan factoriel coloré par classe HCPC")</pre>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Objectif</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+             Dans ce projet d’analyse de données, nous avons étudié un jeu de données portant sur 63 espèces de chauves-souris issues d’une étude scientifique de J. M. Hutcheon et collaborateurs. L’objectif était d’analyser les liens entre la taille du cerveau, certaines régions cérébrales, le régime alimentaire et les clades phylogénétiques à l’aide d’analyses descriptives, d’ACP, de classification non supervisée et d’AFC.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Ce que moi et mes collaborateurs avons fait</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Exploration et préparation du jeu de données</li>
+              <li>Application de l'ACP (Analyse en Composantes Principales)</li>
+              <li>Application de l'AFC / ACM selon les variables</li>
+              <li>Interprétation des axes factoriels et des contributions</li>
+              <li>Visualisation des individus et variables</li>
+              <li>Rédaction d'un rapport de 15–20 pages</li>
+            </ul>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">R / RStudio</span>
+              <span class="tool-badge">ACP</span>
+              <span class="tool-badge">AFC</span>
+              <span class="tool-badge">FactoMineR</span>
+              <span class="tool-badge">Rapport</span>
+            </div>
+
+            <a href="rapports/rapport_SAE_Methodes_factorielles_MOUASSAMI_GAZZAH.pdf" target="_blank" class="btn-outline-custom d-inline-flex align-items-center gap-2 mt-4" style="padding:10px 20px;font-size:.85rem">
+              <i class="bi bi-file-earmark-pdf"></i> Voir le rapport PDF
+              <small style="opacity:.6"></small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalSwanGanz" tabindex="-1" aria-labelledby="modalSwanGanzLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-rose" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">Santé · BUT1</span>
+          <h5 class="modal-title mt-2" id="modalSwanGanzLabel" style="font-family:var(--font-display);font-weight:700">Épidémiologie Clinique — Sonde Swan-Ganz</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font-size:.9rem">
+              <img src="captures/capture_sae_swanganz.png" style="width:100%; display:block; object-fit:cover;">
+            </div>
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);padding:20px;margin-top:16px;color:var(--text-muted);font-size:.85rem">
+              <i class="bi bi-code-slash me-2"></i>
+              <strong>Extrait de code R</strong>
+              <pre style="margin-top:10px;font-size:.78rem;opacity:.7">### Répartition selon l'utilisation de la sonde Swan-Ganz
+
+```{r}
+swang_counts <- table(nouvelle_df$SWANG1)
+print(swang_counts)
+
+barplot(swang_counts,
+        col = c("lightgreen", "orange"),
+        main = "Utilisation de la sonde Swan-Ganz",
+        xlab = "Utilisation de la sonde",
+        ylab = "Nombre de patients",
+        ylim = c(0, max(swang_counts) + 50))</pre>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Objectif</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+              Étude multicentrique américaine portant sur <strong>5 735 patients</strong> en Unité de Soins Intensifs, suivis sur 6 mois. L'objectif était d'évaluer l'efficacité de la sonde de Swan-Ganz en réanimation à travers l'analyse statistique des données cliniques.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Ce que j'ai fait</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Analyse descriptive complète des données (R)</li>
+              <li>Étude des variables cliniques clés</li>
+              <li>Détection et traitement des valeurs aberrantes</li>
+              <li>Gestion des valeurs manquantes (stratégie documentée)</li>
+              <li>Analyse univariée et bivariée</li>
+              <li>Début d'analyse de sous-groupes de patients</li>
+            </ul>
+
+            <div class="project-result" style="background:var(--surface2);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:10px 14px;font-size:.85rem;color:var(--text-muted);margin-top:12px">
+              <strong style="color:var(--accent);display:block;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:3px">💡 Ce que ce projet prouve</strong>
+              Capacité à travailler sur des datasets complexes (5 735 patients), compréhension de la logique d'une étude scientifique, et justification rigoureuse des choix méthodologiques.
+            </div>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">R</span>
+              <span class="tool-badge">Data Cleaning</span>
+              <span class="tool-badge">Stat. desc.</span>
+              <span class="tool-badge">Analyse bivariée</span>
+              <span class="tool-badge">Méthodo. sci.</span>
+            </div>
+<a href="rapports/Rapport_SAE_SwanGanz.pdf" target="_blank" class="btn-outline-custom d-inline-flex align-items-center gap-2 mt-4" style="padding:10px 20px;font-size:.85rem">
+              <i class="bi bi-file-earmark-pdf"></i> Voir le rapport PDF
+              <small style="opacity:.6"></small>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalURSSAF" tabindex="-1" aria-labelledby="modalURSSAFLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background:var(--card-bg);color:var(--text);border:1px solid var(--border);border-radius:var(--radius)">
+      <div class="modal-header" style="border-color:var(--border)">
+        <div>
+          <span class="project-domain tag-indigo" style="font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:50px">Reporting · Alternance</span>
+          <h5 class="modal-title mt-2" id="modalURSSAFLabel" style="font-family:var(--font-display);font-weight:700">Reporting Mensuel — Suivi des Stocks & Fraudes · URSSAF</h5>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font-size:.9rem">
+              <i class="bi bi-image fs-1"></i>
+              <span>📌 Capture du tableau de bord Excel (données anonymisées)</span>
+              <code style="font-size:.75rem">&lt;img src="captures/urssaf_reporting.png" ...&gt;</code>
+            </div>
+            <div style="background:var(--surface2);border:2px dashed var(--border);border-radius:var(--radius);padding:20px;margin-top:16px;color:var(--text-muted);font-size:.85rem">
+              <i class="bi bi-info-circle me-2"></i>
+              <strong>Note de confidentialité</strong>
+              <p style="margin-top:6px;font-size:.82rem;line-height:1.6;margin-bottom:0">Les données présentées sont anonymisées et agrégées, conformément aux obligations de confidentialité liées à ma mission en alternance à l'URSSAF Caisse Nationale.</p>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h6 style="font-family:var(--font-display);font-weight:700;margin-bottom:12px">Contexte & Mission</h6>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">
+              Dans le cadre de mon alternance en tant que Data Analyst à l'<strong>URSSAF Caisse Nationale</strong>, j'ai pris en charge la production mensuelle d'un reporting de suivi des stocks de dossiers entrants, croisé avec une analyse par type de fraude détectée.
+            </p>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Volet Technique</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Requêtage et extraction des données de stocks</li>
+              <li>Utilisation de fonctions Excel avancées</li>
+              <li>Automatisation du tableau de bord pour mise à jour rapide</li>
+              <li>Contrôle qualité des données extraites</li>
+            </ul>
+
+            <h6 style="font-family:var(--font-display);font-weight:700;margin:16px 0 10px">Volet Métier</h6>
+            <ul style="color:var(--text-muted);font-size:.88rem;line-height:1.9;padding-left:18px">
+              <li>Analyse des volumes de dossiers par catégorie de fraude</li>
+              <li>Détection de tendances et alertes sur les anomalies</li>
+              <li>Livraison mensuelle aux équipes métier</li>
+              <li>Communication des résultats à des interlocuteurs non-techniques</li>
+            </ul>
+
+            <div class="project-tools mt-3" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tool-badge">Excel avancé</span>
+              <span class="tool-badge">Requêtage</span>
+              <span class="tool-badge">Extraction</span>
+              <span class="tool-badge">Reporting</span>
+              <span class="tool-badge">Analyse fraude</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="competences">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">Compétences</p>
+      <h2 class="section-title">Mes <span>compétences</span> data</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Compétences techniques et qualités humaines</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4 reveal reveal-delay-1">
+        <div class="skill-block">
+          <div class="skill-block-title"><i class="bi bi-code-slash"></i> Langages & Outils</div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Python</span><span>Avancé</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>SQL</span><span>Avancé</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:82%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Excel / VBA</span><span>Avancé</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>R</span><span>Intermédiaire</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:62%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 reveal reveal-delay-2">
+        <div class="skill-block">
+          <div class="skill-block-title"><i class="bi bi-bar-chart-fill"></i> Visualisation & BI</div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Power BI</span><span>Avancé</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:65%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Matplotlib / Seaborn</span><span>Intermédiaire</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Tableau</span><span>En cours d'apprentissage</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:35%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 reveal reveal-delay-3">
+        <div class="skill-block">
+          <div class="skill-block-title"><i class="bi bi-cpu"></i> Data Science & ML</div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Statistiques</span><span>Avancé</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:87%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Machine Learning</span><span>En cours d'apprentissage</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:72%"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal reveal-delay-1">
+        <div class="skill-block">
+          <div class="skill-block-title"><i class="bi bi-people-fill"></i> Soft Skills</div>
+          <div class="soft-grid">
+            <div class="soft-badge"><i class="bi bi-lightbulb"></i> Pensée analytique</div>
+            <div class="soft-badge"><i class="bi bi-chat-dots"></i> Data Storytelling</div>
+            <div class="soft-badge"><i class="bi bi-check2-circle"></i> Rigueur & précision</div>
+            <div class="soft-badge"><i class="bi bi-people"></i> Travail en équipe</div>
+            <div class="soft-badge"><i class="bi bi-puzzle"></i> Résolution de problèmes</div>
+            <div class="soft-badge"><i class="bi bi-clock"></i> Gestion du temps</div>
+            <div class="soft-badge"><i class="bi bi-translate"></i> Communication claire</div>
+            <div class="soft-badge"><i class="bi bi-arrow-repeat"></i> Adaptabilité</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal reveal-delay-2">
+        <div class="skill-block">
+          <div class="skill-block-title"><i class="bi bi-award"></i> Langues & Certifications</div>
+
+          <p style="font-weight:600;font-size:.88rem;margin-bottom:10px">Langues</p>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Français</span><span>Natif</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:100%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Anglais</span><span>B2/C1 — Courant</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:80%"></div></div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Espagnol</span><span>B2 — Courant</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:72%"></div></div>
+          </div>
+
+
+          <p style="font-weight:600;font-size:.88rem;margin: 20px 0 10px">Certifications</p>
+          <div class="cert-row">
+            <span class="cert-badge"><i class="bi bi-patch-check"></i> PIX</span>
+            <span class="cert-badge"><i class="bi bi-patch-check"></i> Cambridge B2 For School</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="experiences">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">Expériences</p>
+      <h2 class="section-title">Engagements & <span>expériences</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Au-delà des projets académiques, j'ai vécu des expériences humaines enrichissantes</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-6 reveal reveal-delay-1">
+        <div class="exp-card">
+          <div class="exp-type"><i class="bi bi-book me-1"></i> éducatif</div>
+          <div class="exp-title">Tutrice — Aide aux devoirs</div>
+          <div class="exp-org"><i class="bi bi-geo-alt me-1"></i> Particulier Novembre 2024 — Présent</div>
+          <div class="exp-desc">
+            Accompagnement hebdomadaire d'un élève actuellement en 4ème au collège en mathématiques, français, anglais et méthodes de travail. 
+            <br><br>
+            Cette expérience m'a appris à déconstruire des concepts complexes pour les rendre accessibles — une compétence directement transférable au <strong>data storytelling</strong> : expliquer des résultats analytiques à des non-experts.
+          </div>
+          <div class="exp-skills">
+            <span class="exp-skill">Pédagogie</span>
+            <span class="exp-skill">Communication</span>
+            <span class="exp-skill">Patience</span>
+            <span class="exp-skill">Vulgarisation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal reveal-delay-3">
+        <div class="exp-card">
+          <div class="exp-type"><i class="bi bi-briefcase me-1"></i> Engagement associatif</div>
+          <div class="exp-title">Data Analyst et Chargée d'impact</div>
+          <div class="exp-org"><i class="bi bi-geo-alt me-1"></i>NWAJA (association de networking)· 2023 — Présent</div>
+          <div class="exp-desc">
+Transformer les chiffres de l'association en décisions stratégiques et en preuves d'impact.
+            <br><br>
+            Expérience formatrice en <strong>analyse d'audience</strong>. Création de visuels clairs pour suivre la croissance de l'association en temps réel. Créations d'indicateurs clés nettoyage de bases de données. Production de rapports annuels d'impact pour le bureau et les partenaires.
+          </div>
+          <div class="exp-skills">
+            <span class="exp-skill">Canva</span>
+            <span class="exp-skill">Google Analytics</span>
+            <span class="exp-skill">Power BI</span>
+            <span class="exp-skill">Excel</span>
+            <span class="exp-skill">Analyse</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 reveal reveal-delay-4">
+        <div class="exp-card">
+          <div class="exp-type"><i class="bi bi-trophy me-1"></i> Projets compétitifs</div>
+          <div class="exp-title">Concours de Dataviz</div>
+          <div class="exp-org"><i class="bi bi-geo-alt me-1"></i> IUT & INSEE 2024</div>
+          <div class="exp-desc">
+            Participation au concours de Datavisualisation en collaboration avec l'INSEE. Travail en équipe sous contrainte de temps pour produire une analysis complète et une présentation percutante à partir d'une base de données.
+          </div>
+          <div class="exp-skills">
+            <span class="exp-skill">Travail sous pression</span>
+            <span class="exp-skill">Dataviz</span>
+            <span class="exp-skill">Pitch</span>
+            <span class="exp-skill">Créativité</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="personnelle">
+  <div class="container">
+
+    <div class="reveal">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">La personne</p>
+      <h2 class="section-title">Au-delà des <span>données</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Ce qui me nourrit, m'inspire et me donne de l'énergie</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
+        <div class="passion-card">
+          <div class="passion-icon" style="background:rgba(245,158,11,.12)">🏋️</div>
+          <div class="passion-title">Sport & Fitness</div>
+          <div class="passion-desc">La discipline du sport me forge au quotidien. L'endurance, la progression et le dépassement de soi sont des valeurs que j'applique aussi bien en salle qu'en projet data.</div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
+        <div class="passion-card">
+          <div class="passion-icon" style="background:rgba(79,70,229,.10)">🎵</div>
+          <div class="passion-title">Musique</div>
+          <div class="passion-desc">La musique m'aide à me concentrer, créer et me ressourcer. Elle nourrit ma créativité — la même oreille qui entend les patterns musicaux retrouve des patterns dans les données.</div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
+        <div class="passion-card">
+          <div class="passion-icon" style="background:rgba(6,182,212,.10)">✈️</div>
+          <div class="passion-title">Voyage & Cultures</div>
+          <div class="passion-desc">Explorer de nouveaux horizons élargit ma vision du monde. Chaque voyage est une leçon de diversité, d'adaptation et d'ouverture — des qualités essentielles dans un métier global comme la data.</div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="row mt-5 reveal">
+      <div class="col-lg-10 offset-lg-1">
+        <div style="background:var(--gradient);border-radius:var(--radius);padding:40px 48px;text-align:center;color:#fff">
+          <i class="bi bi-quote fs-1 d-block mb-3 opacity-50"></i>
+          <p style="font-size:1.25rem;font-weight:600;font-style:italic;margin-bottom:.5rem;line-height:1.6">
+            "Ce n'est pas tant ce que les données disent qui importe, c'est ce qu'elles permettent de faire."
+          </p>
+          <span style="opacity:.7;font-size:.88rem">Ma philosophie du métier</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+
+    <div class="reveal text-center">
+      <p class="text-uppercase fw-bold" style="color:var(--primary);letter-spacing:.1em;font-size:.82rem">Contact</p>
+      <h2 class="section-title">Travaillons <span>ensemble</span></h2>
+      <div class="divider mx-auto"></div>
+      <p class="section-subtitle">Une opportunité de stage, d'alternance ou un projet collaboratif ?</p>
+    </div>
+
+    <div class="row justify-content-center reveal reveal-delay-1">
+      <div class="col-xl-10">
+        <div class="contact-wrapper">
+          <div class="row g-0">
+
+            <div class="col-lg-5">
+              <div class="contact-info-side">
+                <div>
+                  <h3>Discutons de votre projet data !</h3>
+                  <p>Je suis ouverte à toutes opportunités : stage, alternance, projets freelance, collaborations académiques ou simplement un échange autour de la data.</p>
+                </div>
+
+                <div class="mt-4">
+                  <div class="contact-item">
+                    <div class="contact-item-icon"><i class="bi bi-envelope"></i></div>
+                    <div class="contact-item-text">clara.mouassami@etu.u-paris.fr</div>
+                  </div>
+                  <div class="contact-item">
+                    <div class="contact-item-icon"><i class="bi bi-geo-alt"></i></div>
+                    <div class="contact-item-text">Disponible en Ile-de-France</div>
+                  </div>
+                  <div class="contact-item">
+                    <div class="contact-item-icon"><i class="bi bi-calendar-check"></i></div>
+                    <div class="contact-item-text">Disponible dès maintenant !</div>
+                  </div>
+                </div>
+
+                <div>
+                  <p style="opacity:.7;font-size:.83rem;margin-bottom:12px">Retrouvez-moi sur</p>
+                  <div class="social-links">
+                    <a href="[https://www.linkedin.com/in/clara-mouassami](https://www.linkedin.com/in/clara-mouassami)" class="social-btn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+                    <a href="[https://github.com/claramouassami](https://github.com/claramouassami)" class="social-btn" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
+                    <a href="mailto:clara.mouassami@etu.u-paris.fr" class="social-btn" title="Email"><i class="bi bi-envelope"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="contact-form-side">
+                <h4 style="font-family:var(--font-display);font-weight:700;margin-bottom:1.5rem">Envoyer un message</h4>
+
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label class="form-label">Prénom & Nom</label>
+                    <input type="text" class="form-control" placeholder="Marie Dupont" />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="marie@exemple.com" />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Sujet</label>
+                    <select class="form-select">
+                      <option>Proposition de stage</option>
+                      <option>Offre d'alternance</option>
+                      <option>Collaboration projet</option>
+                      <option>Autre</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-control" rows="5" placeholder="Bonjour, je souhaitais vous contacter au sujet de..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn-primary-custom w-100 d-flex align-items-center justify-content-center gap-2 py-3">
+                      <i class="bi bi-send-fill"></i> Envoyer le message
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-4">
+        <div class="brand">CM.portfolio</div>
+        <div class="tagline">Clara MOUASSAMI</div>
+      </div>
+      <div class="col-lg-4 text-lg-center footer-links d-flex flex-wrap justify-content-lg-center gap-4">
+        <a href="#about">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="col-lg-4 text-lg-end d-flex gap-3 justify-content-lg-end">
+        <a href="[https://www.linkedin.com/in/clara-mouassami](https://www.linkedin.com/in/clara-mouassami)" class="social-btn" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6)">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="[https://github.com/claramouassami](https://github.com/claramouassami)" class="social-btn" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6)">
+          <i class="bi bi-github"></i>
+        </a>
+      </div>
+    </div>
+    <hr class="mt-4 mb-3">
+    <div class="text-center" style="font-size:.82rem;opacity:.5">
+       Portfolio
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" title="Retour en haut"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  /* =============================================
+     DARK MODE TOGGLE
+  ============================================= */
+  const html = document.documentElement;
+  const themeBtn = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  html.setAttribute('data-theme', savedTheme);
+  themeIcon.className = savedTheme === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+
+  themeBtn.addEventListener('click', () => {
+    const current = html.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    themeIcon.className = next === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+  });
+
+  /* =============================================
+     NAVBAR SCROLL STYLE
+  ============================================= */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.style.padding = window.scrollY > 60 ? '8px 0' : '14px 0';
+  });
+
+  /* =============================================
+     BACK TO TOP
+  ============================================= */
+  const backTop = document.getElementById('back-top');
+  window.addEventListener('scroll', () => {
+    backTop.classList.toggle('show', window.scrollY > 400);
+  });
+  backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* =============================================
+     ACTIVE NAV LINK
+  ============================================= */
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => observer.observe(s));
+
+  /* =============================================
+     SCROLL REVEAL
+  ============================================= */
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  revealEls.forEach(el => revealObs.observe(el));
+
+  /* =============================================
+     SKILL BARS ANIMATION
+  ============================================= */
+  const barObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          bar.classList.add('animated');
+        });
+        barObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.skill-block').forEach(el => barObs.observe(el));
+
+  /* =============================================
+     SMOOTH NAV CLOSE ON MOBILE
+  ============================================= */
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      const toggler = document.querySelector('.navbar-toggler');
+      const menu = document.getElementById('navMenu');
+      if (menu.classList.contains('show')) toggler.click();
+    });
+  });
+</script>
+
+</body>
+</html>
