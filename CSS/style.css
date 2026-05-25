@@ -1,26 +1,36 @@
 /* ===================================================
    CSS VARIABLES & THEME
 =================================================== */
+/* ===================================================
+   CSS VARIABLES & THEME — ÉDITION UNIVERSITÉ PARIS CITÉ
+=================================================== */
 :root {
-  --primary:       #4f46e5;
-  --primary-light: #818cf8;
-  --accent:        #06b6d4;
-  --accent2:       #f59e0b;
-  --dark:          #0f172a;
+  /* Éléments principaux : Déclinaisons de Bordeaux institutionnel */
+  --primary:       #8a1538; /* Bordeaux officiel */
+  --primary-light: #a71d43; /* Bordeaux plus clair pour les survols (hover) */
+  --accent:        #6b0d26; /* Bordeaux plus sombre pour les contrastes */
+  --accent2:       #8a1538; /* Harmonisé sur le bordeaux */
+  
+  /* Thème Clair (Light Mode) */
+  --dark:          #0f172a; /* Bleu très profond pour les textes sombres */
   --dark2:         #1e293b;
   --surface:       #ffffff;
-  --surface2:      #f1f5f9;
+  --surface2:      #f8fafc; /* Blanc teinté d'une pointe de bleu très propre */
   --surface3:      #e2e8f0;
   --text:          #0f172a;
-  --text-muted:    #64748b;
-  --border:        rgba(79,70,229,.15);
+  --text-muted:    #475569;
+  --border:        rgba(138, 21, 56, 0.12); /* Bordures subtiles bordeaux */
   --card-bg:       #ffffff;
-  --navbar-bg:     rgba(255,255,255,.85);
-  --gradient:      linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
-  --gradient2:     linear-gradient(135deg, #818cf8 0%, #f59e0b 100%);
-  --shadow-sm:     0 2px 8px rgba(79,70,229,.08);
-  --shadow-md:     0 8px 32px rgba(79,70,229,.12);
-  --shadow-lg:     0 20px 60px rgba(79,70,229,.18);
+  --navbar-bg:     rgba(255, 255, 255, 0.85);
+  
+  /* Dégradés : Monochrome bordeaux vers un bordeaux-bleuté subtil */
+  --gradient:      linear-gradient(135deg, #8a1538 0%, #4c0519 100%);
+  --gradient2:     linear-gradient(135deg, #a71d43 0%, #8a1538 100%);
+  
+  /* Ombres douces teintées en bordeaux/bleu profond */
+  --shadow-sm:     0 2px 8px rgba(138, 21, 56, 0.04);
+  --shadow-md:     0 8px 32px rgba(138, 21, 56, 0.08);
+  --shadow-lg:     0 20px 60px rgba(15, 23, 42, 0.12);
   --radius:        16px;
   --radius-sm:     10px;
   --font-display:  'Syne', sans-serif;
@@ -28,19 +38,25 @@
 }
 
 [data-theme="dark"] {
-  --surface:       #0f172a;
-  --surface2:      #1e293b;
-  --surface3:      #334155;
-  --text:          #f1f5f9;
-  --text-muted:    #94a3b8;
-  --border:        rgba(129,140,248,.15);
-  --card-bg:       #1e293b;
-  --navbar-bg:     rgba(15,23,42,.9);
-  --shadow-sm:     0 2px 8px rgba(0,0,0,.3);
-  --shadow-md:     0 8px 32px rgba(0,0,0,.4);
-  --shadow-lg:     0 20px 60px rgba(0,0,0,.5);
+  /* NOUVEAU Thème Sombre : Noir Ébène & Anthracite avec accents Bordeaux */
+  --surface:       #0b0f19; /* Un noir-bleuté très profond, ultra moderne et reposant */
+  --surface2:      #161c2a; /* Gris-noir plus clair pour les sections secondaires */
+  --surface3:      #222b3e;
+  --text:          #f8fafc; /* Blanc pur très propre */
+  --text-muted:    #94a3b8; /* Gris clair pour les textes secondaires */
+  --border:        rgba(138, 21, 56, 0.25); /* Bordures discrètes teintées bordeaux */
+  --card-bg:       #111723; /* Fond des cartes en noir/anthracite épuré */
+  --navbar-bg:     rgba(11, 15, 25, 0.9);
+  
+  /* Dégradés du mode sombre : On garde ton bordeaux pour les boutons et éléments actifs */
+  --gradient:      linear-gradient(135deg, #8a1538 0%, #4c0519 100%);
+  --gradient2:     linear-gradient(135deg, #a71d43 0%, #8a1538 100%);
+  
+  /* Ombres profondes pour détacher les cartes du fond noir */
+  --shadow-sm:     0 2px 8px rgba(0, 0, 0, 0.6);
+  --shadow-md:     0 8px 32px rgba(0, 0, 0, 0.7);
+  --shadow-lg:     0 20px 60px rgba(0, 0, 0, 0.8);
 }
-
 /* ===================================================
    RESET & BASE
 =================================================== */
@@ -252,44 +268,79 @@ section { padding: 100px 0; }
   transform: translateY(-2px);
 }
 
+
+
 .hero-photo-wrapper {
-  display: flex; justify-content: center; align-items: center;
   position: relative;
-  animation: fadeInRight .8s .2s ease both;
+  width: 380px;  
+  height: 380px; 
+  margin: 0 auto; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+
+.hero-photo {
+  width: 290px; 
+  height: 290px;
+  border-radius: 50%; /* Force la forme ronde */
+  background: var(--gradient); /* dégradé bleu */
+  position: relative;
+  z-index: 2;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  overflow: hidden; 
+  box-shadow: var(--shadow-lg);
+}
+
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recadre proprement ton portrait dans le cercle */
+  border-radius: 50%; /* Double sécurité pour l'arrondi */
+  display: block;
+}
+
 .hero-photo-ring {
   position: absolute;
-  width: 340px; height: 340px;
+  width: 340px; 
+  height: 340px;
   border-radius: 50%;
   border: 2px dashed rgba(79,70,229,.3);
   animation: spin 20s linear infinite;
-}
-.hero-photo {
-  width: 290px; height: 290px;
-  border-radius: 50%;
-  background: var(--gradient);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 5rem;
-  color: rgba(255,255,255,.8);
-  box-shadow: var(--shadow-lg);
-  position: relative;
   z-index: 1;
 }
+
 .hero-stat-card {
   position: absolute;
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 12px 18px;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-lg); /* Ombres un peu plus prononcées */
   font-family: var(--font-display);
   font-weight: 700;
   font-size: .85rem;
   white-space: nowrap;
+  z-index: 2;
 }
 .hero-stat-card .num { font-size: 1.4rem; color: var(--primary); }
-.hero-stat-card.s1 { bottom: 30px; left: -10px; }
-.hero-stat-card.s2 { top: 40px; right: -10px; }
+
+
+
+/* Carte s1 (Modèles / Python) - En bas à gauche */
+.hero-stat-card.s1 { 
+  bottom: 45px; 
+  left: -45px; 
+}
+
+/* Carte s2 (Dashboards / Power BI) - En haut à droite */
+.hero-stat-card.s2 { 
+  top: 55px; 
+  right: -80px; 
+}
 
 .skill-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 2rem; animation: fadeInUp .7s .4s ease both; }
 .skill-chip {
@@ -303,7 +354,6 @@ section { padding: 100px 0; }
   transition: all .2s;
 }
 .skill-chip:hover { background: var(--primary); color: #fff; border-color: var(--primary); transform: translateY(-2px); }
-
 /* ===================================================
    ABOUT
 =================================================== */
